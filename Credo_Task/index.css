@@ -1,0 +1,26 @@
+.image-1{
+    width: 80px;
+    margin-bottom: 0;
+    animation-name: logoo;
+    animation-duration: 2s;
+}
+@keyframes logoo {
+    from{
+        transform:translateX(-290px) ;
+    }
+    
+}
+.sublogo{
+    margin-left: 778px;
+   
+    font-size: 20px;
+    color:aliceblue;
+}
+
+body{
+    /* background-image: url(./images/background.jpg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    z-index: -2;
+}
